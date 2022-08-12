@@ -1,4 +1,3 @@
-KIDS GAMES PRIVACY POLICY
 Your privacy is important to Lucky Rawat Games and I committed to protecting the privacy of parents and kids. Please take a moment to familiarize yourself with our privacy practices.
 
 Lucky Rawat Games uses and makes all attempts to protect all information when you use our apps & services.
